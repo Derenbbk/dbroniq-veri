@@ -1,0 +1,63 @@
+{
+  "surum": 2,
+  "yillar": {
+    "2026": {
+      "kaynak": "Asgari Ücret Tespit Komisyonu 2025/1 kararı; GVK Genel Tebliği Seri No: 332 (RG 31.12.2025); 2026 Mali ve Sosyal Haklar Genelgeleri",
+      "asgariBrut": 33030.0,
+      "sgkTavan": 297270.0,
+      "sgkIsciOrani": 0.14,
+      "issizlikIsciOrani": 0.01,
+      "damgaOrani": 0.00759,
+      "gvDilimleri": [
+        [
+          190000,
+          0.15
+        ],
+        [
+          400000,
+          0.2
+        ],
+        [
+          1500000,
+          0.27
+        ],
+        [
+          5300000,
+          0.35
+        ],
+        [
+          null,
+          0.4
+        ]
+      ],
+      "kidemTavan": [
+        {
+          "bas": "2026-01-01",
+          "bit": "2026-06-30",
+          "tutar": 64948.77
+        },
+        {
+          "bas": "2026-07-01",
+          "bit": "2026-12-31",
+          "tutar": 73729.87
+        }
+      ]
+    }
+  },
+  "kdvOranlari": [
+    1,
+    10,
+    20
+  ],
+  "krediVergi": {
+    "bsmv": 0.15,
+    "kkdf": 0.15
+  },
+  "sabitler": {
+    "issizlikOrani": 0.4,
+    "issizlikTavanOrani": 0.8,
+    "aylikSaat": 225,
+    "fazlaMesaiZam": 1.5,
+    "fazlaSureZam": 1.25
+  }
+}
